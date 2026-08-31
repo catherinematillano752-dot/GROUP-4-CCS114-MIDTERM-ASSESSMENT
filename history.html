@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>History & Timeline - St. Polycarp Parish Church</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background-color: #f3ece4;
+        color: #4a2c11;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 1030;
+      }
+
+      .navbar {
+        background-color: #4a2c11;
+        padding: 15px 20px;
+      }
+
+      .navbar-brand {
+        color: #ffffff;
+        font-size: 1.25rem;
+      }
+
+      #navbarToggleExternalContent {
+        background-color: #3b220c;
+      }
+
+      #navbarToggleExternalContent .nav-link {
+        color: #ffffff;
+        padding: 8px 0;
+      }
+
+      #navbarToggleExternalContent .nav-link:hover {
+        background-color: #2c1a11;
+        color: #f3ece4;
+      }
+
+      #home {
+        color: #ffffff;
+        text-align: center;
+        padding: 80px 20px;
+        background-color: #8c5a32;
+        font-style: italic;
+      }
+
+      .container {
+        padding-top: 30px;
+        padding-bottom: 30px;
+        margin: auto;
+      }
+
+      #history {
+        background-color: #f3ece4;
+        color: #4a2c11;
+        padding: 40px 30px;
+        border-radius: 10px;
+      }
+
+      #history h2 {
+        text-align: center;
+        color: #8c5a32;
+        margin-bottom: 15px;
+        font-weight: bold;
+      }
+
+      .history-intro {
+        text-align: center;
+        max-width: 800px;
+        margin: 0 auto 40px;
+        line-height: 1.7;
+      }
+
+      .history-image {
+        width: 100%;
+        max-height: 250px;
+        object-fit: cover;
+        margin-bottom: 15px;
+        border-radius: 8px;
+      }
+
+      .timeline {
+        position: relative;
+        max-width: 900px;
+        margin: auto;
+      }
+
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 0;
+        bottom: 0;
+        width: 4px;
+        background-color: #8c5a32;
+        transform: translateX(-50%);
+      }
+
+      .timeline-item {
+        position: relative;
+        width: 50%;
+        padding: 10px 40px;
+        box-sizing: border-box;
+      }
+
+      .timeline-item:nth-child(odd) {
+        left: 0;
+        text-align: right;
+      }
+
+      .timeline-item:nth-child(even) {
+        left: 50%;
+        text-align: left;
+      }
+
+      .timeline-item::after {
+        content: "";
+        position: absolute;
+        top: 25px;
+        width: 18px;
+        height: 18px;
+        background-color: #8c5a32;
+        border: 4px solid #f3ece4;
+        border-radius: 50%;
+        z-index: 1;
+      }
+
+      .timeline-item:nth-child(odd)::after {
+        right: -9px;
+      }
+
+      .timeline-item:nth-child(even)::after {
+        left: -9px;
+      }
+
+      .timeline-content {
+        background-color: #ffffff;
+        padding: 20px;
+        border-radius: 10px;
+        border: 1px solid #d1bd8a;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+      }
+
+      .timeline-content h3 {
+        color: #8c5a32;
+        margin-bottom: 10px;
+        font-weight: bold;
+      }
+
+      .timeline-content p {
+        margin-bottom: 0;
+        line-height: 1.6;
+        text-align: justify;
+      }
+
+      footer {
+        background-color: #6b4223;
+        color: #ffffff;
+        text-align: center;
+        padding: 60px 20px;
+        margin-top: 100px;
+      }
+
+      footer h4 {
+        color: #ffffff;
+        margin-bottom: 20px;
+      }
+
+      .members {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 30px;
+        max-width: 900px;
+        margin: auto;
+      }
+
+      .members p {
+        margin: 0;
+        font-size: 14px;
+      }
+
+      img {
+        width: 100%;
+        height: 600px;
+        object-fit: cover;
+        object-position: center 20%;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      img:hover {
+        transform: scale(1.02);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+
+      @media (max-width: 768px) {
+        #home {
+          padding: 70px 20px;
+        }
+
+        #home h1 {
+          font-size: 30px;
+        }
+
+        .timeline::before {
+          left: 20px;
+        }
+
+        .timeline-item,
+        .timeline-item:nth-child(even),
+        .timeline-item:nth-child(odd) {
+          width: 100%;
+          left: 0;
+          text-align: left;
+          padding-left: 55px;
+          padding-right: 10px;
+        }
+
+        .timeline-item:nth-child(odd)::after,
+        .timeline-item:nth-child(even)::after {
+          left: 11px;
+          right: auto;
+        }
+
+        .timeline-content {
+          margin-bottom: 15px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="shadow">
+      <nav class="navbar navbar-dark">
+        <div class="container-fluid">
+          <a class="fw-bolder navbar-brand" href="home.html">
+            St. Polycarp Parish Church
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarToggleExternalContent"
+            aria-controls="navbarToggleExternalContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </nav>
+
+      <div class="collapse shadow-lg" id="navbarToggleExternalContent">
+        <div class="p-4">
+          <h5 class="text-white mb-3">Explore</h5>
+
+          <nav class="nav flex-column">
+            <a class="nav-link" href="home.html">Home</a>
+            <a class="nav-link" href="history.html">History/Timeline</a>
+            <a class="nav-link" href="keyfigures.html">Key Figures</a>
+            <a class="nav-link" href="architectural.html"
+              >Church & Architecture</a
+            >
+            <a class="nav-link" href="faqs.html">FAQs</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div id="home" class="container-fluid shadow mb-5">
+        <h1>History & Timeline</h1>
+        <p class="mb-0">St. Polycarp Parish Church</p>
+      </div>
+
+      <div class="container">
+        <section id="history" class="shadow-lg rounded p-4 p-md-5">
+          <h2>History / Timeline</h2>
+
+          <p class="history-intro">
+            St. Polycarp Parish Church in Cabuyao, Laguna has a long history
+            connected to the religious and cultural development of the
+            community. Explore the important events and developments that shaped
+            the church throughout the years.
+          </p>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-content shadow-sm">
+                <img
+                  src="old.jfif"
+                  class="history-image"
+                  alt="Old St. Polycarp Parish Church"
+                />
+                <h3>1637</h3>
+                <p>
+                  The first church dedicated to St. Polycarp was established by
+                  Augustinian missionaries. The early church became an important
+                  center of Catholic worship for the local community.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-content shadow-sm">
+                <h3>1763</h3>
+                <p>
+                  The original church was affected by flooding, leading to the
+                  construction of a new church on higher and more stable ground
+                  in the town proper of Cabuyao.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-content shadow-sm">
+                <h3>1771</h3>
+                <p>
+                  The stone church was completed. The historic structure
+                  reflects the Spanish-era influence on religious architecture
+                  in the Philippines.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-content shadow-sm">
+                <img
+                  src="document.jfif"
+                  class="history-image"
+                  alt="Historical document"
+                />
+                <h3>1935</h3>
+                <p>
+                  The church and its surrounding area witnessed the Sakdalista
+                  uprising on May 2–3. This event became an important part of
+                  Cabuyao's local history.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-content shadow-sm">
+                <h3>1940s – World War II</h3>
+                <p>
+                  During the Japanese occupation, the church became associated
+                  with the events of World War II and served the community
+                  during a difficult period in Philippine history.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-content shadow-sm">
+                <h3>Post-War Period</h3>
+                <p>
+                  After World War II, repairs and improvements helped preserve
+                  the historic structure. The church continued to serve as a
+                  place of worship and community gathering.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-content shadow-sm">
+                <img
+                  src="tower.jfif"
+                  class="history-image"
+                  alt="St. Polycarp Parish Church tower"
+                />
+                <h3>1966</h3>
+                <p>
+                  The Diocese of San Pablo was established, and St. Polycarp
+                  Parish became part of the new diocese while continuing its
+                  religious and pastoral mission.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-content shadow-sm">
+                <img
+                  src="new.jfif"
+                  class="history-image"
+                  alt="Recent St. Polycarp Parish Church"
+                />
+                <h3>2025 – Restoration</h3>
+                <p>
+                  Restoration and conservation efforts helped preserve the
+                  historic church. Important parts of the church were restored
+                  as part of efforts to protect its heritage.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-content shadow-sm">
+                <h3>Present Day</h3>
+                <p>
+                  Today, St. Polycarp Parish Church continues to serve as a
+                  place of worship, prayer, community activities, and religious
+                  celebrations. It remains an important historical landmark of
+                  Cabuyao, Laguna.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="shadow-sm">
+      <h4>Group Members:</h4>
+
+      <div class="members">
+        <p>LAGUA, PAUL ANDREW M.</p>
+        <p>LAPITAN, ANDREI ISHMAEL B.</p>
+        <p>LLANTO, DAVE MICHAEL C.</p>
+        <p>MATILLANO, CATHERINE</p>
+        <p>MIER, PAUL KRISTOFFER N.</p>
+        <p>OBAOB, JULIAN WAYNE B.</p>
+        <p>PANGANIBAN, TRISHA ANNE E.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

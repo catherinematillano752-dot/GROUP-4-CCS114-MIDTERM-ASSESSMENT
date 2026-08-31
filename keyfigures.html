@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Key Figures - St. Polycarp Parish Church</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background-color: #f3ece4;
+        color: #4a2c11;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 1030;
+      }
+
+      .navbar {
+        background-color: #4a2c11;
+        padding: 15px 20px;
+      }
+
+      .navbar-brand {
+        color: #ffffff;
+        font-size: 1.25rem;
+      }
+
+      #navbarToggleExternalContent {
+        background-color: #3b220c;
+      }
+      #navbarToggleExternalContent .nav-link {
+        color: #ffffff;
+        padding: 8px 0;
+      }
+
+      #navbarToggleExternalContent .nav-link:hover {
+        background-color: #2c1a11;
+        color: #f3ece4;
+      }
+
+      #keyfigures {
+        color: #ffffff;
+        text-align: center;
+        padding: 80px 20px;
+        background-color: #8c5a32;
+        font-style: italic;
+      }
+
+      .text-accent {
+        color: #8c5a32;
+      }
+
+      .badge-tag {
+        color: #8c5a32;
+        letter-spacing: 0.5px;
+      }
+
+      .btn-custom {
+        background-color: #8c5a32;
+        color: #ffffff;
+        border: none;
+      }
+
+      .btn-custom:hover {
+        background-color: #6b4223;
+        color: #ffffff;
+      }
+
+      .hero-img {
+        width: 100%;
+        height: 600px;
+        object-fit: cover;
+        object-position: center 20%;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      .hero-img:hover {
+        transform: scale(1.02);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+
+      .carousel-control-prev-icon,
+      .carousel-control-next-icon {
+        filter: invert(30%) sepia(40%) saturate(1000%) hue-rotate(345deg);
+      }
+
+      footer {
+        background-color: #6b4223;
+        color: #ffffff;
+        text-align: center;
+        padding: 60px 20px;
+        margin-top: 100px;
+      }
+
+      footer h4 {
+        color: #ffffff;
+        margin-bottom: 20px;
+      }
+
+      .members {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 30px;
+        max-width: 900px;
+        margin: auto;
+      }
+
+      .members p {
+        margin: 0;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="shadow">
+      <nav class="navbar navbar-dark">
+        <div class="container-fluid">
+          <a class="fw-bolder navbar-brand" href="home.html">
+            St. Polycarp Parish Church
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarToggleExternalContent"
+            aria-controls="navbarToggleExternalContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </nav>
+
+      <div class="collapse shadow-lg" id="navbarToggleExternalContent">
+        <div class="p-4">
+          <h5 class="text-white mb-3">Explore</h5>
+
+          <nav class="nav flex-column">
+            <a class="nav-link" href="home.html">Home</a>
+            <a class="nav-link" href="history.html">History/Timeline</a>
+            <a class="nav-link" href="keyfigures.html">Key Figures</a>
+            <a class="nav-link" href="architectural.html"
+              >Church & Architecture</a
+            >
+            <a class="nav-link" href="faqs.html">FAQs</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div id="keyfigures" class="container-fluid shadow mb-5">
+        <h1>Key Historical Figures</h1>
+        <p class="mb-0">
+          Prominent personalities who shaped the story of St. Polycarp Parish
+          Church
+        </p>
+      </div>
+
+      <div
+        id="heroCarousel"
+        class="carousel slide py-3"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div
+              class="container-fluid px-lg-5 shadow-lg p-4 p-md-5 mb-5 rounded key-figure-card"
+            >
+              <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                  <div class="position-relative d-inline-block w-100">
+                    <img
+                      src="benigno.jfif"
+                      class="img-fluid hero-img"
+                      alt="Gen. Guillermo Francisco"
+                    />
+                  </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                  <p class="badge-tag text-uppercase fw-bold mb-2">
+                    Historical Legacy
+                  </p>
+                  <h1 class="display-4 fw-bold mb-3 text-accent">
+                    Hi, I'm Gen. Guillermo Francisco
+                  </h1>
+                  <p class="lead mb-4 fs-5 me-lg-4" style="text-align: justify">
+                    Chief of the Philippine Constabulary. I directed forces that
+                    suppressed the Sakdalistas in Cabuyao, ending the revolt at
+                    Saint Polycarp Parish.
+                  </p>
+                  <div class="d-flex gap-3 mb-3">
+                    <button
+                      class="btn btn-custom rounded-pill px-4 py-2.5 fw-semibold"
+                    >
+                      Learn my role
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div
+              class="container-fluid px-lg-5 shadow-lg p-4 p-md-5 mb-5 rounded key-figure-card"
+            >
+              <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                  <div class="position-relative d-inline-block w-100">
+                    <img
+                      src="maligat.jfif"
+                      class="img-fluid hero-img"
+                      alt="Fr. Mardie J. Maligat"
+                    />
+                  </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                  <p class="badge-tag text-uppercase fw-bold mb-2">
+                    Historical Legacy
+                  </p>
+                  <h1 class="display-4 fw-bold mb-3 text-accent">
+                    Hi, I'm Fr. Mardie J. Maligat
+                  </h1>
+                  <p class="lead mb-4 fs-5 me-lg-4" style="text-align: justify">
+                    Parish Priest of Saint Polycarp Parish. I led the 2021–2025
+                    restoration projects, ensuring the church’s heritage was
+                    preserved and consecrated anew.
+                  </p>
+                  <div class="d-flex gap-3 mb-3">
+                    <button
+                      class="btn btn-custom rounded-pill px-4 py-2.5 fw-semibold"
+                    >
+                      Learn my role
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div
+              class="container-fluid px-lg-5 shadow-lg p-4 p-md-5 mb-5 rounded key-figure-card"
+            >
+              <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                  <div class="position-relative d-inline-block w-100">
+                    <img
+                      src="saint polycarp.jfif"
+                      class="img-fluid hero-img"
+                      alt="St. Polycarp of Smyrna"
+                    />
+                  </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                  <p class="badge-tag text-uppercase fw-bold mb-2">
+                    Historical Legacy
+                  </p>
+                  <h1 class="display-4 fw-bold mb-3 text-accent">
+                    Hi, I'm St. Polycarp of Smyrna
+                  </h1>
+                  <p class="lead mb-4 fs-5 me-lg-4" style="text-align: justify">
+                    Disciple of St. John the Apostle, martyred in 155 AD. My
+                    steadfast faith anchors the parish’s identity and inspires
+                    generations of Cabuyeños.
+                  </p>
+                  <div class="d-flex gap-3 mb-3">
+                    <button
+                      class="btn btn-custom rounded-pill px-4 py-2.5 fw-semibold"
+                    >
+                      Learn my role
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div
+              class="container-fluid px-lg-5 shadow-lg p-4 p-md-5 mb-5 rounded key-figure-card"
+            >
+              <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                  <div class="position-relative d-inline-block w-100">
+                    <img
+                      src="quezon.jpg"
+                      class="img-fluid hero-img"
+                      alt="Manuel L. Quezon"
+                    />
+                  </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                  <p class="badge-tag text-uppercase fw-bold mb-2">
+                    Historical Legacy
+                  </p>
+                  <h1 class="display-4 fw-bold mb-3 text-accent">
+                    Hi, I'm Manuel L. Quezon
+                  </h1>
+                  <p class="lead mb-4 fs-5 me-lg-4" style="text-align: justify">
+                    President of the Commonwealth of the Philippines in 1935. I
+                    ordered the suppression of the Sakdal uprising, including
+                    the confrontation in Cabuyao.
+                  </p>
+                  <div class="d-flex gap-3 mb-3">
+                    <button
+                      class="btn btn-custom rounded-pill px-4 py-2.5 fw-semibold"
+                    >
+                      Learn my role
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#heroCarousel"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#heroCarousel"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </main>
+
+    <footer class="shadow-sm">
+      <h4>Group Members:</h4>
+
+      <div class="members">
+        <p>LAGUA, PAUL ANDREW M.</p>
+        <p>LAPITAN, ANDREI ISHMAEL B.</p>
+        <p>LLANTO, DAVE MICHAEL C.</p>
+        <p>MATILLANO, CATHERINE</p>
+        <p>MIER, PAUL KRISTOFFER N.</p>
+        <p>OBAOB, JULIAN WAYNE B.</p>
+        <p>PANGANIBAN, TRISHA ANNE E.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

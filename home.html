@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>St. Polycarp Parish Church</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background-color: #f3ece4;
+        color: #4a2c11;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 1030;
+      }
+
+      .navbar {
+        background-color: #4a2c11;
+        padding: 15px 20px;
+      }
+
+      .navbar-brand {
+        color: #ffffff;
+        font-size: 1.25rem;
+      }
+
+      #navbarToggleExternalContent {
+        background-color: #3b220c;
+      }
+
+      #navbarToggleExternalContent .nav-link {
+        color: #ffffff;
+        padding: 8px 0;
+      }
+
+      #navbarToggleExternalContent .nav-link:hover {
+        background-color: #2c1a11;
+        color: #f3ece4;
+      }
+
+      #home {
+        color: #ffffff;
+        text-align: center;
+        padding: 80px 20px;
+        background-color: #8c5a32;
+        font-style: italic;
+      }
+
+      .text-accent {
+        color: #8c5a32;
+      }
+
+      .container {
+        padding-top: 30px;
+        padding-bottom: 30px;
+        margin: auto;
+      }
+
+      img {
+        border-radius: 10px;
+        transition: transform 0.3s ease;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+      }
+
+      img:hover {
+        transform: scale(1.03);
+      }
+
+      #intro,
+      #intro-img,
+      #intro-img div {
+        background-color: #f3ece4;
+        color: #4a2c11;
+      }
+
+      #intro {
+        color: #4a2c11;
+        display: flex;
+        align-items: stretch;
+        padding: 0;
+      }
+
+      #intro p,
+      #highlights p {
+        text-align: justify;
+      }
+
+      #intro div {
+        width: 100%;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      #highlights,
+      #overview {
+        background-color: #f3ece4;
+        color: #4a2c11;
+        padding: 30px;
+      }
+
+      #highlights h2,
+      #overview h2 {
+        padding: 10px;
+        padding-top: 20px;
+        text-align: center;
+      }
+
+      #highlights p,
+      #overview p {
+        text-align: justify;
+        margin-bottom: 0;
+        line-height: 1.7;
+      }
+
+      footer {
+        background-color: #6b4223;
+        color: #ffffff;
+        text-align: center;
+        padding: 60px 20px;
+        margin-top: 100px;
+      }
+
+      footer h4 {
+        color: #ffffff;
+        margin-bottom: 20px;
+      }
+
+      .members {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 30px;
+        max-width: 900px;
+        margin: auto;
+      }
+
+      .members p {
+        margin: 0;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="shadow">
+      <nav class="navbar navbar-dark">
+        <div class="container-fluid">
+          <a class="fw-bolder navbar-brand" href="home.html">
+            St. Polycarp Parish Church
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarToggleExternalContent"
+            aria-controls="navbarToggleExternalContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </nav>
+
+      <div class="collapse shadow-lg" id="navbarToggleExternalContent">
+        <div class="p-4">
+          <h5 class="text-white mb-3">Explore</h5>
+
+          <nav class="nav flex-column">
+            <a class="nav-link" href="home.html">Home</a>
+            <a class="nav-link" href="history.html">History/Timeline</a>
+            <a class="nav-link" href="keyfigures.html">Key Figures</a>
+            <a class="nav-link" href="architectural.html"
+              >Church & Architecture</a
+            >
+            <a class="nav-link" href="faqs.html">FAQs</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div id="home" class="container-fluid shadow mb-5">
+        <h1>Welcome to St. Polycarp Parish Church</h1>
+        <p class="mb-0">Diocese of San Pablo</p>
+      </div>
+
+      <div class="container py-3">
+        <div
+          class="container-fluid px-lg-5 shadow-lg p-4 p-md-5 mb-5 rounded key-figure-card"
+        >
+          <div class="row g-4 align-items-stretch">
+            <div class="col-md-6" id="intro-img">
+              <div class="p-3 h-100 d-flex align-items-center">
+                <img
+                  src="intro.jpg"
+                  class="img-fluid w-100"
+                  alt="St. Polycarp Parish Church"
+                />
+              </div>
+            </div>
+
+            <div class="col-md-6" id="intro">
+              <div>
+                <h2 class="display-5 fw-bold mb-3 text-accent">Introduction</h2>
+
+                <p class="lead fs-5" style="line-height: 1.7">
+                  St. Polycarp Parish Church is a Catholic church under the
+                  Diocese of San Pablo. It serves as a place of worship, prayer,
+                  and spiritual guidance for the local community. The church is
+                  dedicated to St. Polycarp, an early Christian bishop and
+                  martyr known for his strong faith. It continues to bring
+                  people together through religious celebrations, community
+                  activities, and service.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container py-3">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-md-6">
+            <div
+              class="shadow-lg p-4 rounded key-figure-card h-100"
+              id="highlights"
+            >
+              <div>
+                <img
+                  src="C1.webp"
+                  class="img-fluid w-100 mb-3"
+                  alt="Parish Highlights"
+                />
+                <h2 class="fw-bold text-accent">Parish Highlights</h2>
+
+                <p>
+                  St. Polycarp Parish Church is a place of faith, worship, and
+                  community. It welcomes parishioners for religious
+                  celebrations, prayer, and meaningful gatherings. The parish
+                  also preserves its history, traditions, and connection with
+                  the local community.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div
+              class="shadow-lg p-4 rounded key-figure-card h-100"
+              id="overview"
+            >
+              <div>
+                <img src="C2.jpg" class="img-fluid w-100 mb-3" alt="Overview" />
+                <h2 class="fw-bold text-accent">Overview</h2>
+
+                <p>
+                  Discover the history, people, architecture, and traditions
+                  that make St. Polycarp Parish Church a meaningful part of the
+                  community. Explore the different aspects of the parish and
+                  learn more about its role in the lives of the people it
+                  serves.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="shadow-sm">
+      <h4>Group Members:</h4>
+
+      <div class="members">
+        <p>LAGUA, PAUL ANDREW M.</p>
+        <p>LAPITAN, ANDREI ISHMAEL B.</p>
+        <p>LLANTO, DAVE MICHAEL C.</p>
+        <p>MATILLANO, CATHERINE</p>
+        <p>MIER, PAUL KRISTOFFER N.</p>
+        <p>OBAOB, JULIAN WAYNE B.</p>
+        <p>PANGANIBAN, TRISHA ANNE E.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
